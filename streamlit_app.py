@@ -6,7 +6,6 @@ import warnings
 import numpy as np
 from PIL import Image, ImageOps
 import streamlit as st
-import torch
 from transformers import AutoModelForCausalLM, AutoProcessor
 from transformers.tokenization_utils_base import PreTrainedTokenizerBase
 
