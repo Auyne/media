@@ -1,3 +1,7 @@
 streamlit
 torch
-
+numpy
+pillow
+transformers
+einops
+timm
