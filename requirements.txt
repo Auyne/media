@@ -1,8 +1,2 @@
---extra-index-url https://download.pytorch.org/whl/cpu
 torch
-streamlit
-numpy
-pillow
-transformers
-einops
-timm
+
